@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="SSH (sftp://wangshaoxiong@172.18.18.66:22/gpool/home/wangshaoxiong/.conda/envs/anaclip/bin/python)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="SSH (sftp://wangshaoxiong@172.18.18.66:22/gpool/home/wangshaoxiong/.conda/envs/anaclip/bin/python)" project-jdk-type="Python SDK" />
+</project>
